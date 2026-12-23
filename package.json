@@ -1,0 +1,26 @@
+{
+  "name": "share-ledger",
+  "version": "1.2.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "app": "npm run build && bash mac/build.sh",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "check:flows": "node tests/flows.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.540.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.27.7",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3"
+  }
+}
